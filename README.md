@@ -86,4 +86,4 @@ Hi I'm Risto, a hobbyist coder.
 
 ![Visitor count](https://visitor-badge.laobi.icu/badge?page_id=RistoQ.RistoQ)
 
-<!-- last-updated -->2026-11-30 07:09 UTC<!-- /last-updated -->
+<!-- last-updated -->2026-12-01 15:05 UTC<!-- /last-updated -->
